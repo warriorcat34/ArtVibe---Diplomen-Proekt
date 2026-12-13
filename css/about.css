@@ -1,0 +1,25 @@
+@import url('base.css');
+
+.text-page {
+  padding-top: 8px;
+}
+
+.text-page .content-panel {
+  margin-top: 28px;
+}
+
+.content-panel h2 {
+  font: 700 24px 'Playfair Display', Georgia, serif;
+  color: var(--brown-dark);
+  margin: 26px 0 8px;
+}
+
+.content-panel h2:first-child {
+  margin-top: 0;
+}
+
+.content-panel p {
+  margin: 0 0 17px;
+  color: #5d554e;
+  line-height: 1.9;
+}

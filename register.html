@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="bg">
+	<head>
+		<meta charset="UTF-8"/>
+				<link rel="stylesheet" href="css/register.css"/>
+</head>
+	<body>
+		<header class="site-header">
+			<a class="brand" href="index.html" aria-label="ArtVibe – начална страница">ArtVibe</a>
+			<nav class="main-nav" aria-label="Основна навигация">
+				<a href="index.html">Начална страница</a>
+				<a href="sales.html">Продажби</a>
+				<a href="about.html">За нас</a>
+				<a href="faq.html">FAQ</a>
+			</nav>
+			<div class="header-icons">
+				<a href="cart.html" aria-label="Количка" title="Количка">
+					<svg viewBox="0 0 24 24" aria-hidden="true">
+						<path d="M2 3h2l2.2 12.2a2 2 0 0 0 2 1.7h9.9a2 2 0 0 0 1.9-1.4L22 8H5"/>
+						<circle cx="9" cy="21" r="1"/>
+						<circle cx="18" cy="21" r="1"/>
+					</svg>
+				</a>
+				<a href="login.html" aria-label="Вход" title="Вход">
+					<svg viewBox="0 0 24 24" aria-hidden="true">
+						<circle cx="12" cy="7" r="4"/>
+						<path d="M4 21c.5-4.2 3.2-6.5 8-6.5s7.5 2.3 8 6.5"/>
+					</svg>
+				</a>
+				<a href="sales.html" aria-label="Търсене" title="Търсене">
+					<svg viewBox="0 0 24 24" aria-hidden="true">
+						<circle cx="10.8" cy="10.8" r="7.2"/>
+						<path d="m16.2 16.2 5 5"/>
+					</svg>
+				</a>
+			</div>
+		</header>
+
+		<main class="auth-stage">
+			<form class="auth-form" id="registerForm">
+				<h1>РЕГИСТРАЦИЯ</h1>
+
+				<label for="name">Име и фамилия</label>
+				<input id="name" name="name" type="text" placeholder="Въведете име и фамилия" required=""/>
+
+					<label for="email">Имейл адрес</label>
+					<input id="email" name="email" type="email" placeholder="Въведете имейл адрес" required=""/>
+
+						<label for="password">Парола</label>
+						<input id="password" name="password" type="password" placeholder="Изберете парола" required=""/>
+
+							<label for="confirmPassword">Потвърдете паролата</label>
+							<input id="confirmPassword" name="confirmPassword" type="password" placeholder="Повторете паролата" required=""/>
+
+								<div class="form-actions">
+									<button class="btn" type="submit">РЕГИСТРАЦИЯ</button>
+								</div>
+
+								<p class="auth-switch">
+									Вече имате акаунт? <a href="login.html">Влезте тук!</a>
+								</p>
+							</form>
+		</main>
+
+		<script>
+			document.getElementById('registerForm').addEventListener('submit', function (event) {
+			event.preventDefault();
+
+			var password = document.getElementById('password').value;
+			var confirmPassword = document.getElementById('confirmPassword').value;
+
+			if (password !== confirmPassword) {
+			alert('Паролите не съвпадат!');
+			return;
+			}
+
+			alert('Успешна регистрация!');
+			window.location.href = 'index.html';
+			});
+		</script>
+
+		<footer class="site-footer">
+			<div>
+				<strong>ArtVibe</strong>
+				<p>Изкуството заслужава да бъде открито.</p>
+			</div>
+			<div class="footer-contact">
+				<span>☎ +359 000 000 000</span>
+				<span>✉ hello@artvibe.example</span>
+			</div>
+			<small>© 2026 ArtVibe. Всички права запазени.</small>
+		</footer>
+	</body>
+</html>

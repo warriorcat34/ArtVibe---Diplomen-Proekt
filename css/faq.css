@@ -1,0 +1,54 @@
+@import url('base.css');
+
+.text-page {
+  padding-top: 8px;
+}
+
+.faq-block {
+  margin: 28px 0 36px;
+}
+
+.faq-block h2 {
+  font: 700 25px 'Playfair Display', Georgia, serif;
+  color: var(--brown-dark);
+  margin: 0 0 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--line);
+}
+
+details {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  margin: 10px 0;
+  box-shadow: 0 3px 10px rgba(67, 43, 26, .04);
+}
+
+summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 14px 18px;
+  font-weight: 600;
+  color: #44372d;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+summary:after {
+  content: "＋";
+  float: right;
+  color: var(--brown);
+}
+
+details[open] summary:after {
+  content: "−";
+}
+
+details p {
+  margin: 0;
+  padding: 0 18px 17px;
+  color: #655b52;
+  line-height: 1.8;
+}

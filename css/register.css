@@ -1,0 +1,77 @@
+@import url('base.css');
+
+.auth-stage {
+  min-height: calc(100vh - 180px);
+  display: grid;
+  place-items: center;
+  padding: 48px 18px;
+  background: linear-gradient(rgba(251, 248, 243, .88), rgba(251, 248, 243, .88)), url('../images/login-background.jpg') center/cover;
+}
+
+.auth-form {
+  width: min(520px, 100%);
+  background: rgba(255, 253, 249, .97);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 34px clamp(22px, 5vw, 52px);
+  box-shadow: var(--shadow);
+}
+
+.auth-form h1 {
+  text-align: center;
+  font: 700 32px 'Playfair Display', Georgia, serif;
+  margin: 0 0 26px;
+}
+
+.auth-form label {
+  display: block;
+  font-weight: 600;
+  font-size: 14px;
+  margin: 15px 0 6px;
+}
+
+.auth-form input {
+  width: 100%;
+  padding: 12px 13px;
+  border: 1px solid #cfc2b5;
+  border-radius: 4px;
+  background: #fff;
+  font: 15px 'DM Sans', sans-serif;
+}
+
+.auth-form input:focus {
+  outline: 2px solid #b78c68;
+  outline-offset: 1px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 24px;
+}
+
+.form-actions .btn {
+  flex: 1;
+}
+
+.auth-switch {
+  text-align: center;
+  margin: 20px 0 0;
+  font-size: 14px;
+}
+
+.auth-switch a {
+  color: #2865a0;
+  font-weight: 600;
+}
+
+.auth-switch a:hover {
+  text-decoration: none;
+}
+
+@media (max-width: 460px) {
+  .form-actions {
+    flex-direction: column;
+  }
+}

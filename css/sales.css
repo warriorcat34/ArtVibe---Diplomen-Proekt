@@ -1,0 +1,190 @@
+@import url('base.css');
+
+.sales-banner {
+  width: 100%;
+  height: 210px;
+  background: #e6d9cd;
+  overflow: hidden;
+  border-bottom: 1px solid var(--line);
+}
+
+.sales-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.sales-layout {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  align-items: start;
+  gap: 28px;
+  padding-top: 24px;
+}
+
+.filters {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+  padding: 0;
+  width: 100%;
+}
+
+.filters h2,
+.filters h3,
+.filters .filter-title,
+.filters .sort-title {
+  font: 700 13px 'DM Sans', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+  color: #fff;
+  margin: 0;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--brown-dark);
+  background: var(--brown);
+}
+
+.filters ul,
+.filters .filter-list,
+.filters .sort-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.filters li,
+.filters .filter-option,
+.filters .sort-option {
+  border-bottom: 1px solid var(--line);
+}
+
+.filters li:last-child,
+.filters .filter-option:last-child,
+.filters .sort-option:last-child {
+  border-bottom: 0;
+}
+
+.filters a,
+.filters button,
+.filters label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 9px 14px;
+  font-size: 13px;
+  color: var(--ink);
+  text-decoration: none;
+  background: transparent;
+  border: 0;
+  text-align: left;
+  cursor: pointer;
+  transition: background .15s, color .15s;
+}
+
+.filters a:hover,
+.filters button:hover,
+.filters label:hover {
+  background: #f3ebe2;
+  color: var(--brown-dark);
+}
+
+.filters .active,
+.filters [aria-pressed="true"],
+.filters [aria-current="true"] {
+  background: #ebe0d4;
+  color: var(--brown-dark);
+  font-weight: 600;
+}
+
+/* Всички картини на един ред една до друга БЕЗ хоризонтален скрол бар */
+.sales-layout > :not(.filters),
+.sales-layout > :not(.filters) > div,
+.sales-grid,
+.products-grid,
+.arts-grid,
+.gallery-grid,
+.artworks-grid {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  align-items: stretch !important;
+  gap: 12px !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  overflow-x: visible !important;
+  padding-bottom: 0 !important;
+  margin: 0 !important;
+}
+
+.sales-layout > .art-card {
+  flex: 1 1 0 !important;
+  min-width: 0 !important;
+}
+
+.sales-layout .art-card {
+  flex: 1 1 0 !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  background: var(--paper);
+  border: 2px solid #c9b4a0;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.sales-layout .art-image {
+  width: 100%;
+  height: 185px;
+  object-fit: cover;
+  display: block;
+  border-radius: 0;
+  border: 0;
+  border-bottom: 2px solid #c9b4a0;
+}
+
+.sales-layout .card-info {
+  padding: 9px 10px 11px;
+}
+
+.sales-layout .art-card h3 {
+  margin: 0 0 2px;
+  font-size: 15px;
+}
+
+.sales-layout .rating {
+  margin: 2px 0 4px;
+  font-size: 13px;
+}
+
+@media (max-width: 900px) {
+  .sales-layout {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .sales-layout > :not(.filters),
+  .sales-grid,
+  .products-grid,
+  .arts-grid,
+  .gallery-grid,
+  .artworks-grid {
+    flex-wrap: wrap !important;
+  }
+
+  .sales-layout .art-card {
+    flex: 1 1 calc(50% - 12px) !important;
+  }
+}
+
+@media (max-width: 560px) {
+  .sales-banner {
+    height: 165px;
+  }
+
+  .sales-layout .art-card {
+    flex: 1 1 100% !important;
+  }
+}

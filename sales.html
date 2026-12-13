@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="bg">
+	<head>
+		<meta charset="UTF-8"/>
+					<title>Продажби | ArtVibe</title>
+					<link rel="stylesheet" href="css/sales.css"/>
+	</head>
+	<body>
+		<header class="site-header">
+			<a class="brand" href="index.html" aria-label="ArtVibe – начална страница">ArtVibe</a>
+			<nav class="main-nav" aria-label="Основна навигация">
+				<a href="index.html">Начална страница</a>
+				<a href="sales.html">Продажби</a>
+				<a href="about.html">За нас</a>
+				<a href="faq.html">FAQ</a>
+			</nav>
+			<div class="header-icons">
+				<a href="cart.html" aria-label="Количка" title="Количка">
+					<svg viewBox="0 0 24 24" aria-hidden="true">
+						<path d="M2 3h2l2.2 12.2a2 2 0 0 0 2 1.7h9.9a2 2 0 0 0 1.9-1.4L22 8H5"/>
+						<circle cx="9" cy="21" r="1"/>
+						<circle cx="18" cy="21" r="1"/>
+					</svg>
+				</a>
+				<a href="login.html" aria-label="Вход" title="Вход">
+					<svg viewBox="0 0 24 24" aria-hidden="true">
+						<circle cx="12" cy="7" r="4"/>
+						<path d="M4 21c.5-4.2 3.2-6.5 8-6.5s7.5 2.3 8 6.5"/>
+					</svg>
+				</a>
+				<a href="sales.html" aria-label="Търсене" title="Търсене">
+					<svg viewBox="0 0 24 24" aria-hidden="true">
+						<circle cx="10.8" cy="10.8" r="7.2"/>
+						<path d="m16.2 16.2 5 5"/>
+					</svg>
+				</a>
+			</div>
+		</header>
+		<main>
+			<div class="sales-banner">
+				<img src="images/nachalnastranitsa.jpg" alt="Банер с произведения на изкуството"/>
+			</div>
+			<div class="sales-layout section-wrap">
+				<aside class="filters">
+					<h2>ФИЛТРИ</h2>
+					<h3>СОРТИРАЙ ПО:</h3>
+					<a href="#artworks">Цена: Ниска към Висока</a>
+					<a href="#artworks">Цена: Висока към Ниска</a>
+					<a href="#artworks">Рейтинг: 1 - 5</a>
+					<a href="#artworks">Рейтинг: 5 - 1</a>
+				</aside>
+				<section class="artwork-area" id="artworks">
+					<div class="art-grid">
+						<article class="art-card">
+							<img class="art-image" src="images/painting-01.jpg" alt="Картина – Морски залез"/>
+								<div class="card-info">
+									<h3>Морски залез</h3>
+									<div class="rating">
+										★★★★★ <span>4.8 (24)</span>
+									</div>
+									<p class="art-meta">Мария Георгиева</p>
+									<p class="art-meta">Пейзаж</p>
+									<p class="price">€120.00</p>
+								</div>
+						</article>
+						<article class="art-card">
+							<img class="art-image" src="images/painting-02.jpg" alt="Картина – Цветна хармония"/>
+								<div class="card-info">
+									<h3>Цветна хармония</h3>
+									<div class="rating">
+										★★★★★ <span>4.9 (31)</span>
+									</div>
+									<p class="art-meta">Иван Петров</p>
+									<p class="art-meta">Абстракт</p>
+									<p class="price">€150.00</p>
+								</div>
+						</article>
+						<article class="art-card">
+							<img class="art-image" src="images/painting-04.jpg" alt="Картина – Градски ритъм"/>
+								<div class="card-info">
+									<h3>Градски ритъм</h3>
+									<div class="rating">
+										★★★★★ <span>4.5 (16)</span>
+									</div>
+									<p class="art-meta">Петър Стоянов</p>
+									<p class="art-meta">Градски пейзаж</p>
+									<p class="price">€110.00</p>
+								</div>
+						</article>
+						<article class="art-card">
+							<img class="art-image" src="images/painting-05.jpg" alt="Картина – Нежни цветя"/>
+								<div class="card-info">
+									<h3>Нежни цветя</h3>
+									<div class="rating">
+										★★★★★ <span>4.7 (20)</span>
+									</div>
+									<p class="art-meta">Елена Димитрова</p>
+									<p class="art-meta">Натюрморт</p>
+									<p class="price">€90.00</p>
+								</div>
+						</article>
+						<article class="art-card">
+							<img class="art-image" src="images/painting-06.jpg" alt="Картина – Планинска тишина"/>
+								<div class="card-info">
+									<h3>Планинска тишина</h3>
+									<div class="rating">
+										★★★★★ <span>4.9 (12)</span>
+									</div>
+									<p class="art-meta">Димитър Колев</p>
+									<p class="art-meta">Пейзаж</p>
+									<p class="price">€200.00</p>
+								</div>
+						</article>
+						<article class="art-card">
+							<img class="art-image" src="images/painting-07.jpg" alt="Картина – Поглед"/>
+								<div class="card-info">
+									<h3>Поглед</h3>
+									<div class="rating">
+										★★★★★ <span>4.6 (15)</span>
+									</div>
+									<p class="art-meta">Александър Димов</p>
+									<p class="art-meta">Портрет</p>
+									<p class="price">€170.00</p>
+								</div>
+						</article>
+					</div>
+				</section>
+			</div>
+		</main>
+		<footer class="site-footer">
+			<div>
+				<strong>ArtVibe</strong>
+				<p>Изкуството заслужава да бъде открито.</p>
+			</div>
+			<div class="footer-contact">
+				<span>☎ +359 000 000 000</span>
+				<span>✉ hello@artvibe.example</span>
+			</div>
+			<small>© 2026 ArtVibe. Всички права запазени.</small>
+		</footer>
+	</body>
+</html>
